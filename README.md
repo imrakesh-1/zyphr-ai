@@ -25,8 +25,8 @@ Zyphr AI is a next-generation coding interview tool designed to give you the edg
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/imrakesh-1/interview-coder-v2.git
-    cd interview-coder-v2
+    git clone https://github.com/imrakesh-1/zyphr-ai.git
+    cd zyphr-ai
     ```
 
 2.  **Install dependencies:**
